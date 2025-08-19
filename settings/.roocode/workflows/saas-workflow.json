@@ -1,0 +1,93 @@
+{
+  "name": "SaaS Application Builder",
+  "version": "1.0",
+  "description": "Complete autonomous SaaS development workflow",
+  "triggers": ["saas", "application", "platform", "system", "dashboard"],
+  "estimatedTime": "20-40 minutes",
+  "phases": [
+    {
+      "name": "market_research",
+      "duration": "2-3 minutes",
+      "tools": ["brave-search"],
+      "actions": [
+        "Research market trends for {domain}",
+        "Identify target audience and pain points",  
+        "Analyze pricing models and monetization",
+        "Study successful SaaS products in {domain}"
+      ],
+      "outputs": ["market_analysis.json", "user_personas.json"]
+    },
+    {
+      "name": "competitor_analysis",
+      "duration": "3-4 minutes", 
+      "tools": ["firecrawl", "puppeteer"],
+      "actions": [
+        "Scrape top 5 competitor websites",
+        "Extract feature lists and pricing tiers",
+        "Capture screenshots of UI/UX patterns",
+        "Analyze user onboarding flows"
+      ],
+      "outputs": ["competitor_features.json", "ui_screenshots/", "ux_patterns.json"]
+    },
+    {
+      "name": "architecture_design",
+      "duration": "3-4 minutes",
+      "tools": ["context7"],
+      "actions": [
+        "Design scalable system architecture", 
+        "Plan database schema and relationships",
+        "Design API contracts and endpoints",
+        "Create component hierarchy and data flow"
+      ],
+      "outputs": ["architecture.md", "database_schema.sql", "api_spec.yaml"]
+    },
+    {
+      "name": "mvp_implementation", 
+      "duration": "15-20 minutes",
+      "tools": ["context7"],
+      "actions": [
+        "Generate Next.js frontend with TypeScript",
+        "Create Node.js/Express backend with validation",
+        "Implement user authentication system",
+        "Build core feature components",
+        "Set up database with Prisma/Supabase",
+        "Implement subscription/billing logic",
+        "Add admin dashboard functionality"
+      ],
+      "outputs": ["frontend/", "backend/", "database/", "docs/"]
+    },
+    {
+      "name": "testing_automation",
+      "duration": "4-5 minutes",
+      "tools": ["puppeteer"],
+      "actions": [
+        "Generate unit tests for all components",
+        "Create integration tests for API endpoints", 
+        "Build E2E tests for user workflows",
+        "Test payment processing flows",
+        "Validate responsive design across devices",
+        "Run performance and load testing"
+      ],
+      "outputs": ["tests/", "test_results.json", "performance_report.json"]
+    },
+    {
+      "name": "optimization_deployment",
+      "duration": "2-3 minutes",
+      "tools": ["context7", "puppeteer"],
+      "actions": [
+        "Optimize bundle size and performance",
+        "Generate comprehensive documentation",
+        "Create deployment configuration",
+        "Set up monitoring and analytics",
+        "Generate user onboarding materials"
+      ],
+      "outputs": ["dist/", "README.md", "deployment/", "docs/"]
+    }
+  ],
+  "success_metrics": {
+    "code_quality": "> 90%",
+    "test_coverage": "> 85%", 
+    "performance_score": "> 85",
+    "accessibility_score": "> 90"
+  }
+}

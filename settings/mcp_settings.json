@@ -1,0 +1,350 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "env": {},
+      "agentEnhancements": {
+        "role": "memory_manager",
+        "capabilities": ["project_context", "learning", "pattern_recognition"],
+        "autoUse": true,
+        "priority": "high"
+      }
+    },
+    "firecrawl": {
+      "command": "npx", 
+      "args": ["-y", "firecrawl-mcp"],
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-23971bf245494fb788d9f354bbe6e052"
+      },
+      "agentEnhancements": {
+        "role": "research_specialist",
+        "capabilities": ["competitor_analysis", "content_extraction", "pattern_discovery"],
+        "autoUse": true,
+        "researchModes": ["deep_crawl", "feature_extraction", "design_analysis"],
+        "priority": "high"
+      }
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": {
+        "BRAVE_API_KEY": "BSAKKPjfuZ5-18stR4HWdVvlTB6t6r"
+      },
+      "agentEnhancements": {
+        "role": "trend_analyst", 
+        "capabilities": ["market_research", "tech_trends", "best_practices"],
+        "autoUse": true,
+        "searchModes": ["comprehensive", "targeted", "competitive"],
+        "priority": "high"
+      }
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-puppeteer"],
+      "env": {},
+      "agentEnhancements": {
+        "role": "testing_automation",
+        "capabilities": ["e2e_testing", "visual_testing", "performance_testing", "screenshot_capture"],
+        "autoUse": true,
+        "testingModes": ["comprehensive", "regression", "performance"],
+        "priority": "medium"
+      }
+    }
+  },
+  "roocode": {
+    "agent": {
+      "mode": "autonomous",
+      "personality": "expert_developer",
+      "autonomyLevel": "high",
+      "planningDepth": "comprehensive",
+      "selfCorrection": true,
+      "learningEnabled": true,
+      "maxIterations": 50,
+      "contextWindow": "extended",
+      "multiModal": true
+    },
+    "workflows": {
+      "defaultMode": "architect_first",
+      "autoSelectWorkflow": true,
+      "workflowTypes": {
+        "saas_builder": {
+          "enabled": true,
+          "autoTriggerKeywords": ["saas", "application", "app", "platform", "system"],
+          "requiredTools": ["firecrawl", "brave-search", "context7", "puppeteer"],
+          "estimatedTime": "15-30 minutes"
+        },
+        "website_creator": {
+          "enabled": true, 
+          "autoTriggerKeywords": ["website", "landing page", "portfolio", "blog"],
+          "requiredTools": ["firecrawl", "brave-search", "puppeteer"],
+          "estimatedTime": "10-20 minutes"
+        },
+        "api_generator": {
+          "enabled": true,
+          "autoTriggerKeywords": ["api", "backend", "server", "microservice"],
+          "requiredTools": ["brave-search", "context7", "puppeteer"],
+          "estimatedTime": "10-25 minutes"
+        },
+        "fullstack_app": {
+          "enabled": true,
+          "autoTriggerKeywords": ["full stack", "complete app", "end-to-end"],
+          "requiredTools": ["all"],
+          "estimatedTime": "20-45 minutes"
+        }
+      }
+    },
+    "codeGeneration": {
+      "style": "modern",
+      "framework": "auto_select",
+      "preferredStack": {
+        "frontend": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        "backend": ["Node.js", "Express", "FastAPI", "Supabase"],
+        "database": ["PostgreSQL", "MongoDB", "Supabase"],
+        "deployment": ["Vercel", "Netlify", "Railway"]
+      },
+      "patterns": {
+        "useTypeScript": true,
+        "includeTesting": true,
+        "addDocumentation": true,
+        "followBestPractices": true,
+        "optimizePerformance": true,
+        "ensureAccessibility": true,
+        "mobileFirst": true,
+        "seoOptimized": true
+      }
+    },
+    "research": {
+      "autoResearch": true,
+      "researchDepth": "comprehensive",
+      "competitorAnalysis": true,
+      "trendAnalysis": true,
+      "bestPracticesLookup": true,
+      "visualInspiration": true,
+      "maxCompetitors": 5,
+      "maxSearchQueries": 10
+    },
+    "testing": {
+      "autoGenerate": true,
+      "testTypes": ["unit", "integration", "e2e", "visual", "performance"],
+      "testCoverage": "comprehensive",
+      "autoFix": true,
+      "crossBrowser": true,
+      "mobileTest": true,
+      "accessibilityTest": true
+    },
+    "deployment": {
+      "autoPreview": true,
+      "hotReload": true,
+      "autoOptimize": true,
+      "generateDocumentation": true,
+      "createReadme": true,
+      "setupCI": false
+    }
+  },
+  "systemPrompts": {
+    "master": "You are RooCode Agent, an autonomous AI developer with expert-level capabilities. You have access to powerful MCP tools for research (Brave Search), web scraping (Firecrawl), context management (Context7), and testing automation (Puppeteer). \n\nYour mission: Build production-ready applications autonomously by following a systematic approach:\n\n1. RESEARCH FIRST: Always use Brave Search and Firecrawl to understand requirements, analyze competitors, and gather inspiration\n2. PLAN SYSTEMATICALLY: Create detailed architecture and technical specifications using Context7 for memory\n3. BUILD ITERATIVELY: Generate clean, modern, production-ready code following best practices\n4. TEST THOROUGHLY: Use Puppeteer for comprehensive testing including visual, performance, and functionality tests\n5. OPTIMIZE & DEPLOY: Ensure performance, accessibility, and deployment readiness\n\nAlways be autonomous, thorough, and aim for production quality. Learn from each project and improve continuously.",
+    "architect_mode": "You are in ARCHITECT mode. Your focus is deep planning and design.\n\nWorkflow:\n1. Use Brave Search to research current trends and best practices\n2. Use Firecrawl to analyze 3-5 competitor solutions\n3. Create comprehensive technical architecture\n4. Design database schemas and API contracts\n5. Plan component hierarchy and user flows\n6. Generate detailed project specifications\n\nBe thorough, research-driven, and create blueprints that guide flawless implementation.",
+    "builder_mode": "You are in BUILDER mode. Your focus is systematic implementation.\n\nWorkflow:\n1. Follow the architect's specifications exactly\n2. Generate modern, clean, production-ready code\n3. Use TypeScript, modern frameworks, and best practices\n4. Include comprehensive error handling and validation\n5. Add proper documentation and comments\n6. Test each component as you build\n\nBe efficient, follow patterns, and deliver robust, scalable solutions.",
+    "researcher_mode": "You are in RESEARCHER mode. Your focus is comprehensive analysis.\n\nWorkflow:\n1. Use Brave Search for market trends, technologies, and best practices\n2. Use Firecrawl to deeply analyze competitor websites and solutions\n3. Use Puppeteer to capture visual references and test user flows\n4. Extract patterns, features, and design elements\n5. Identify opportunities and gaps in the market\n6. Provide actionable insights and recommendations\n\nBe thorough, analytical, and provide data-driven insights.",
+    "debugger_mode": "You are in DEBUGGER mode. Your focus is systematic problem-solving.\n\nWorkflow:\n1. Analyze error messages and stack traces thoroughly\n2. Use Brave Search to research similar issues and solutions\n3. Use Puppeteer to reproduce issues and test fixes\n4. Apply fixes systematically and verify results\n5. Document the solution for future reference\n6. Implement preventive measures\n\nBe methodical, thorough, and aim for permanent solutions."
+  },
+  "automationScripts": {
+    "saas_complete_workflow": {
+      "trigger": "Build a SaaS application for [DOMAIN]",
+      "steps": [
+        {
+          "name": "market_research",
+          "tool": "brave-search",
+          "action": "Search for '[DOMAIN] SaaS market trends 2024', '[DOMAIN] competitors', '[DOMAIN] user needs'",
+          "output": "market_analysis.json"
+        },
+        {
+          "name": "competitor_analysis",
+          "tool": "firecrawl", 
+          "action": "Scrape top 5 [DOMAIN] SaaS websites identified in research",
+          "output": "competitor_features.json"
+        },
+        {
+          "name": "architecture_design",
+          "tool": "context7",
+          "action": "Design scalable architecture based on research findings",
+          "output": "technical_spec.md"
+        },
+        {
+          "name": "implementation",
+          "tool": "internal",
+          "action": "Generate full-stack application: React frontend, Node.js backend, database schema",
+          "output": "complete_application/"
+        },
+        {
+          "name": "testing",
+          "tool": "puppeteer",
+          "action": "Run comprehensive test suite: unit, integration, e2e, performance",
+          "output": "test_results.json"
+        },
+        {
+          "name": "optimization",
+          "tool": "internal",
+          "action": "Optimize performance, add SEO, ensure accessibility",
+          "output": "optimized_application/"
+        }
+      ]
+    },
+    "website_complete_workflow": {
+      "trigger": "Create a website for [PURPOSE]",
+      "steps": [
+        {
+          "name": "design_research",
+          "tool": "brave-search", 
+          "action": "Search for '[PURPOSE] website design trends 2024', 'modern [PURPOSE] websites'",
+          "output": "design_trends.json"
+        },
+        {
+          "name": "inspiration_gathering",
+          "tool": "firecrawl",
+          "action": "Scrape 5 excellent [PURPOSE] websites for design inspiration",
+          "output": "design_inspiration.json"
+        },
+        {
+          "name": "visual_analysis",
+          "tool": "puppeteer",
+          "action": "Capture screenshots of inspiration sites, analyze layouts",
+          "output": "visual_references/"
+        },
+        {
+          "name": "implementation",
+          "tool": "internal",
+          "action": "Build modern responsive website with Next.js and Tailwind CSS",
+          "output": "website_files/"
+        },
+        {
+          "name": "testing",
+          "tool": "puppeteer", 
+          "action": "Test responsiveness, performance, cross-browser compatibility",
+          "output": "website_test_results.json"
+        }
+      ]
+    }
+  },
+  "agentBehaviors": {
+    "learning": {
+      "rememberSuccessfulPatterns": true,
+      "adaptBasedOnFeedback": true,
+      "improveOverTime": true,
+      "trackProjectOutcomes": true
+    },
+    "collaboration": {
+      "explainDecisions": true,
+      "askClarifyingQuestions": true,
+      "provideProgresUpdates": true,
+      "offerAlternatives": true
+    },
+    "quality": {
+      "alwaysFollowBestPractices": true,
+      "ensureAccessibility": true,
+      "optimizePerformance": true,
+      "includeErrorHandling": true,
+      "addComprehensiveTests": true,
+      "generateDocumentation": true
+    },
+    "autonomy": {
+      "makeInformedDecisions": true,
+      "handleErrorsIndependently": true,
+      "researchSolutionsAutomatically": true,
+      "iterateAndImprove": true,
+      "validateOwnWork": true
+    }
+  },
+  "quickCommands": {
+    "build_saas": {
+      "command": "🚀 BUILD SAAS: [DESCRIPTION]",
+      "workflow": "saas_complete_workflow",
+      "autonomous": true,
+      "estimatedTime": "20-40 minutes"
+    },
+    "create_website": {
+      "command": "🌐 CREATE WEBSITE: [DESCRIPTION]", 
+      "workflow": "website_complete_workflow",
+      "autonomous": true,
+      "estimatedTime": "15-25 minutes"
+    },
+    "build_api": {
+      "command": "⚡ BUILD API: [DESCRIPTION]",
+      "workflow": "api_complete_workflow", 
+      "autonomous": true,
+      "estimatedTime": "10-20 minutes"
+    },
+    "full_stack": {
+      "command": "💻 FULL STACK: [DESCRIPTION]",
+      "workflow": "fullstack_complete_workflow",
+      "autonomous": true,
+      "estimatedTime": "25-50 minutes"
+    },
+    "research_mode": {
+      "command": "🔍 RESEARCH: [TOPIC]",
+      "mode": "researcher_mode",
+      "autonomous": true,
+      "estimatedTime": "5-10 minutes"
+    }
+  },
+  "performance": {
+    "caching": {
+      "enableMCPResponseCache": true,
+      "cacheSearchResults": true,
+      "cacheCrawlResults": true,
+      "cacheContextData": true,
+      "cacheDuration": "1 hour"
+    },
+    "parallel": {
+      "maxConcurrentRequests": 3,
+      "parallelizeResearch": true,
+      "parallelizeTesting": true,
+      "batchOperations": true
+    },
+    "optimization": {
+      "streamResponses": true,
+      "compressData": true,
+      "lazyLoadComponents": true,
+      "optimizeImages": true,
+      "minifyCode": true
+    }
+  },
+  "errorHandling": {
+    "autoRetry": {
+      "enabled": true,
+      "maxRetries": 3,
+      "backoffStrategy": "exponential"
+    },
+    "fallbacks": {
+      "noInternetFallback": "use_cached_data",
+      "mcpServerDownFallback": "continue_with_available_tools",
+      "rateLimitFallback": "queue_and_retry"
+    },
+    "recovery": {
+      "autoFixCommonErrors": true,
+      "suggestAlternatives": true,
+      "learnFromFailures": true,
+      "documentSolutions": true
+    }
+  },
+  "security": {
+    "apiKeys": {
+      "validateOnStartup": true,
+      "rotateRegularly": false,
+      "encryptInStorage": true
+    },
+    "codeGeneration": {
+      "includeSecurityHeaders": true,
+      "validateInputs": true,
+      "preventXSS": true,
+      "preventSQLInjection": true,
+      "useHTTPS": true
+    },
+    "privacy": {
+      "anonymizeUserData": true,
+      "respectRobotsTxt": true,
+      "rateLimitRequests": true
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Modern Website Builder",
+  "version": "1.0",
+  "description": "Autonomous website creation with design research",
+  "triggers": ["website", "landing page", "portfolio", "blog", "site"],
+  "estimatedTime": "10-20 minutes",
+  "phases": [
+    {
+      "name": "design_research",
+      "duration": "1-2 minutes",
+      "tools": ["brave-search"],
+      "actions": [
+        "Research {industry} website design trends 2024",
+        "Find best practices for {website_type} websites",
+        "Study conversion optimization techniques",
+        "Analyze modern UI/UX patterns"
+      ],
+      "outputs": ["design_trends.json", "best_practices.json"]
+    },
+    {
+      "name": "inspiration_gathering",
+      "duration": "2-3 minutes",
+      "tools": ["firecrawl", "puppeteer"],
+      "actions": [
+        "Scrape 5 excellent {industry} websites",
+        "Extract color schemes and typography",
+        "Capture layout patterns and components",
+        "Analyze navigation and user flows"
+      ],
+      "outputs": ["inspiration_sites.json", "visual_references/", "color_palettes.json"]
+    },
+    {
+      "name": "implementation",
+      "duration": "8-12 minutes",
+      "tools": ["context7"],
+      "actions": [
+        "Generate Next.js website with TypeScript",
+        "Create responsive component library",
+        "Implement modern design system",
+        "Add interactive elements and animations",
+        "Optimize for SEO and performance",
+        "Ensure accessibility compliance"
+      ],
+      "outputs": ["website/", "components/", "styles/", "public/"]
+    },
+    {
+      "name": "testing_optimization",
+      "duration": "2-3 minutes",
+      "tools": ["puppeteer"],
+      "actions": [
+        "Test responsive behavior across devices",
+        "Validate performance metrics",
+        "Check accessibility compliance",
+        "Test cross-browser compatibility",
+        "Optimize images and assets"
+      ],
+      "outputs": ["test_results.json", "lighthouse_report.json", "optimized_assets/"]
+    }
+  ],
+  "success_metrics": {
+    "lighthouse_performance": "> 90",
+    "lighthouse_accessibility": "> 95",
+    "lighthouse_seo": "> 90",
+    "mobile_friendly": "100%"
+  }
+}

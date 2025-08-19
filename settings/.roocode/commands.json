@@ -1,0 +1,53 @@
+{
+  "commands": {
+    "saas_builder": {
+      "trigger": "🚀 BUILD SAAS:",
+      "description": "Complete SaaS application development",
+      "workflow": "saas-builder",
+      "autonomous": true,
+      "example": "🚀 BUILD SAAS: project management platform for remote teams"
+    },
+    "website_creator": {
+      "trigger": "🌐 CREATE WEBSITE:",
+      "description": "Modern responsive website creation", 
+      "workflow": "website-builder",
+      "autonomous": true,
+      "example": "🌐 CREATE WEBSITE: landing page for AI startup with pricing"
+    },
+    "api_generator": {
+      "trigger": "⚡ BUILD API:",
+      "description": "RESTful API development with documentation",
+      "workflow": "api-builder", 
+      "autonomous": true,
+      "example": "⚡ BUILD API: user authentication with JWT and password reset"
+    },
+    "fullstack_app": {
+      "trigger": "💻 FULL STACK:",
+      "description": "Complete full-stack application",
+      "workflow": "fullstack-builder",
+      "autonomous": true,
+      "example": "💻 FULL STACK: e-commerce platform with admin dashboard"
+    },
+    "research_mode": {
+      "trigger": "🔍 RESEARCH:",
+      "description": "Comprehensive market and technical research",
+      "mode": "researcher",
+      "autonomous": true,
+      "example": "🔍 RESEARCH: current trends in fintech mobile apps"
+    },
+    "debug_mode": {
+      "trigger": "🔧 DEBUG:",
+      "description": "Systematic debugging and issue resolution",
+      "mode": "debugger", 
+      "autonomous": true,
+      "example": "🔧 DEBUG: React hydration mismatch in Next.js app"
+    }
+  },
+  "auto_triggers": {
+    "saas_keywords": ["saas", "platform", "dashboard", "system", "application"],
+    "website_keywords": ["website", "landing page", "portfolio", "blog", "site"],
+    "api_keywords": ["api", "backend", "server", "endpoint", "microservice"],
+    "research_keywords": ["research", "analyze", "trends", "competitors", "market"],
+    "debug_keywords": ["fix", "debug", "error", "issue", "problem", "broken"]
+  }
+}

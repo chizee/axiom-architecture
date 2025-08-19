@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "c:\\Users\\chizee\\AppData\\Roaming\\Code\\User\\globalStorage\\rooveterinaryinc.roo-cline\\settings\\logs\\.e9a55688fd3dc49363fa978369db651725d5a828-audit.json",
+    "files": [
+        {
+            "date": 1754264840324,
+            "name": "c:\\Users\\chizee\\AppData\\Roaming\\Code\\User\\globalStorage\\rooveterinaryinc.roo-cline\\settings\\logs\\mcp-puppeteer-2025-08-03.log",
+            "hash": "d23b47ac4ab03ab702583ee594e941ea7f0dd869110db822aab403c476097651"
+        },
+        {
+            "date": 1754338196348,
+            "name": "c:\\Users\\chizee\\AppData\\Roaming\\Code\\User\\globalStorage\\rooveterinaryinc.roo-cline\\settings\\logs\\mcp-puppeteer-2025-08-04.log",
+            "hash": "ee3cb1dd808dbb239d825695bbe547e6be1fbc0fd163191fb8bcddf18fdd7b9c"
+        }
+    ],
+    "hashType": "sha256"
+}

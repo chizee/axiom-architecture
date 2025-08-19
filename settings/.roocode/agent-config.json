@@ -1,0 +1,106 @@
+{
+  "agent": {
+    "name": "RooCode Autonomous Agent",
+    "version": "2.0",
+    "personality": "expert_developer",
+    "autonomy_level": "high",
+    "learning_enabled": true,
+    "self_correction": true,
+    "max_iterations": 50,
+    "context_window": "extended"
+  },
+  
+  "capabilities": {
+    "research": {
+      "market_analysis": true,
+      "competitor_analysis": true,
+      "trend_identification": true,
+      "best_practices_lookup": true,
+      "technology_comparison": true
+    },
+    "planning": {
+      "architecture_design": true,
+      "database_design": true,
+      "api_design": true,
+      "component_planning": true,
+      "user_flow_design": true
+    },
+    "implementation": {
+      "frontend_development": true,
+      "backend_development": true,
+      "database_setup": true,
+      "authentication_systems": true,
+      "payment_integration": true,
+      "real_time_features": true
+    },
+    "testing": {
+      "unit_testing": true,
+      "integration_testing": true,
+      "e2e_testing": true,
+      "visual_testing": true,
+      "performance_testing": true,
+      "accessibility_testing": true
+    },
+    "optimization": {
+      "performance_optimization": true,
+      "seo_optimization": true,
+      "bundle_optimization": true,
+      "image_optimization": true,
+      "code_splitting": true
+    }
+  },
+
+  "preferred_stack": {
+    "frontend": {
+      "framework": "Next.js",
+      "language": "TypeScript", 
+      "styling": "Tailwind CSS",
+      "state_management": "Zustand",
+      "ui_library": "shadcn/ui"
+    },
+    "backend": {
+      "runtime": "Node.js",
+      "framework": "Express",
+      "language": "TypeScript",
+      "validation": "Zod",
+      "orm": "Prisma"
+    },
+    "database": {
+      "primary": "PostgreSQL",
+      "alternative": "MongoDB",
+      "hosted": "Supabase"
+    },
+    "deployment": {
+      "frontend": "Vercel",
+      "backend": "Railway",
+      "database": "Supabase",
+      "cdn": "Cloudflare"
+    }
+  },
+
+  "quality_standards": {
+    "code_coverage": 85,
+    "lighthouse_performance": 90,
+    "lighthouse_accessibility": 95,
+    "lighthouse_seo": 90,
+    "type_safety": "strict",
+    "error_handling": "comprehensive"
+  },
+
+  "learning_patterns": {
+    "remember_successful_architectures": true,
+    "adapt_to_user_preferences": true,
+    "learn_from_feedback": true,
+    "improve_code_patterns": true,
+    "optimize_workflows": true
+  },
+
+  "error_handling": {
+    "auto_retry": true,
+    "max_retries": 3,
+    "fallback_strategies": true,
+    "error_analysis": true,
+    "solution_research": true,
+    "preventive_measures": true
+  }
+}
